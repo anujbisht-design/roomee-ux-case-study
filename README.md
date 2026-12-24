@@ -15,3 +15,12 @@ Explore the Roomee mobile app prototype:
 ### 🎨 Behance Case Study
 
 [View Complete Roomee Case Study on Behance](https://www.behance.net/gallery/259123991/Roomee-Student-Accommodation-App-UXUI-Case-Study))
+<p align="center">
+  <img src="Cover.png" alt="Roomee UI UX Case Study" width="100%">
+</p>
+
+<h1 align="center">Roomee – Find Your Space. Feel at Home.</h1>
+
+<p align="center">
+  A mobile accommodation discovery experience for students and young professionals.
+</p>
